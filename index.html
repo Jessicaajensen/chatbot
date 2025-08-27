@@ -8,28 +8,35 @@
      <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-   <div>
+    
+   <div id="chatbot_box">
+    <h1>Chatbot</h1>
+    <div id="chatbot">
     <div id="header">
         <img src="img/Profile Image.svg" alt="user">
     </div>
 
     <div id="chat_window">
-        <div class="answer_messages">
-             <p class="answer">text</p>
-        </div>
+        <section class="answer_messages">
+             <article class="question">Question</article>
+        </section>
 
-        <div class="response_messages">
-             <p class="response">text</p>
-        </div>
+        <section class="response_messages">
+             <article class="response">Response</article>
+        </section>
     </div>
 
     <div id="search_area">
-        <div>
+        <form>
+            <div>
             <input type="search">
             <img src="img/Icon/Mic.svg" alt="record">
             <img src="img/Icon/Image.svg" alt="image">
-        </div>
+            </div>
+        
         <button><img src="img/Icon/Mic.png" alt=""></button>
+        </form>
+    </div>
     </div>
    </div>
 </body>
