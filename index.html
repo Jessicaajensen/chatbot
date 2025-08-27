@@ -8,32 +8,29 @@
      <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="chatbot-container">
-        <div class="chat-header">
-            <h1>ChatBot Assistant</h1>
-            <div class="status-indicator"></div>
+   <div>
+    <div id="header">
+        <img src="img/Profile Image.svg" alt="user">
+    </div>
+
+    <div id="chat_window">
+        <div class="answer_messages">
+             <p class="answer">text</p>
         </div>
-        
-        <div class="chat-messages" id="chatMessages">
-            <div class="welcome-message">
-                Hi! I'm your AI assistant. How can I help you today?
-            </div>
-        </div>
-        
-        <div class="typing-indicator" id="typingIndicator">
-            <div class="typing-dots">
-                <div class="typing-dot"></div>
-                <div class="typing-dot"></div>
-                <div class="typing-dot"></div>
-            </div>
-        </div>
-        
-        <div class="chat-input-container">
-            <div class="input-group">
-                <input type="text" id="messageInput" placeholder="Type your message..." autocomplete="off">
-                <button id="sendButton">➤</button>
-            </div>
+
+        <div class="response_messages">
+             <p class="response">text</p>
         </div>
     </div>
+
+    <div id="search_area">
+        <div>
+            <input type="search">
+            <img src="img/Icon/Mic.svg" alt="record">
+            <img src="img/Icon/Image.svg" alt="image">
+        </div>
+        <button><img src="img/Icon/Mic.png" alt=""></button>
+    </div>
+   </div>
 </body>
 </html>
