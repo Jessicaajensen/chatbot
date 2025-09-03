@@ -14,8 +14,18 @@
 </div>
 <% } %>
 
-  <div class="chat-container">
-  <h1>Min Chatbot</h1>
+<h1>Min Chatbot</h1>
+
+ <div class="chat-messages">
+  <% messages.forEach(msg => { %>
+  <div class="message <%= msg.sender.toLowerCase() %>">
+    <strong><%= msg.sender %>:</strong> <%= msg.text %>
+  </div>
+  <% }) %>
+</div>
+
+ <div class="chat-container">
+
   <form method="POST" action="/chat" class="chat-form">
     <input
       type="text"
@@ -24,15 +34,10 @@
       required />
     <button type="submit">Send</button>
   </form>
+  
 </div>
 
-   <div class="chat-messages">
-  <% messages.forEach(msg => { %>
-  <div class="message <%= msg.sender.toLowerCase() %>">
-    <strong><%= msg.sender %>:</strong> <%= msg.text %>
-  </div>
-  <% }) %>
-</div>
+  
 
 
   </body>
